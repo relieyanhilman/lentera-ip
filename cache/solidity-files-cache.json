@@ -1,0 +1,41 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Development\\hackathon_2026\\fingerprint-poc\\contracts\\Fingerprint.sol": {
+      "lastModificationDate": 1779175518885,
+      "contentHash": "6adda7cc5a1c1986c34d667f0181f4e8",
+      "sourceName": "contracts/Fingerprint.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.24"
+      ],
+      "artifacts": [
+        "Fingerprint"
+      ]
+    }
+  }
+}
