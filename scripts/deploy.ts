@@ -16,7 +16,6 @@ async function main() {
   console.log("\nFingerprint deployed to:", address);
   console.log("\nSalin ke .env.local:");
   console.log(`CONTRACT_ADDRESS=${address}`);
-  console.log(`HARDHAT_PRIVATE_KEY=${(await deployer.provider.send("eth_accounts", []))[0]}`);
 }
  
 main().catch((err) => {
